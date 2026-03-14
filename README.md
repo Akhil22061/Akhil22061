@@ -1,4 +1,4 @@
-# Hey, I'm Akhil 
+# I'm Akhil Aggarwal 
 
 **Software Engineering (Honours) + Commerce @ Monash University**  
 Melbourne, VIC · Building things at the intersection of tech and business
