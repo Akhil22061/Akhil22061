@@ -22,14 +22,14 @@ Melbourne, VIC · Building things at the intersection of tech and business
 
 ### 📱 Mobile Fitness Tracker
 Android fitness tracking app built in **Java + Kotlin** with SQLite data persistence.  
-MVC architecture, activity logging, progress visualisation, and goal-setting — tested on physical device.  
+MVC architecture, activity logging, progress visualisation, and goal-setting tested on physical device.  
 `Java` `Kotlin` `Android SDK` `SQLite`
 
 ---
 
 ### 🤖 FranklyAI
 AI-powered UX testing tool built in 24hrs at the **FrankieOne FrankieFest Hackathon**.  
-Automated 25+ UI test cycles using 3 distinct AI personas — generating screen recordings, click traces, and JSON sentiment datasets to surface usability failures before real users see them.  
+Automated 25+ UI test cycles using 3 distinct AI personas generating screen recordings, click traces, and JSON sentiment datasets to surface usability failures before real users see them.  
 `Python` `LLM APIs` `Agentic AI`  
 → [View repo](https://github.com/Akhil22061/FranklyAI)
 
